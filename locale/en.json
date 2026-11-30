@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Health Light",
+    "description": "Adds a green/yellow/red light beside the context meter that predicts when continuing this session will cost more than restarting it."
+  }
+}

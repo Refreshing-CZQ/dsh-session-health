@@ -1,0 +1,4 @@
+﻿node_modules/
+_backup/
+HANDOFF.md
+*.tgz
